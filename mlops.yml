@@ -1,0 +1,108 @@
+name: Fase III - MLOps GitOps
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+
+  ci-cd:
+
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 20
+
+    steps:
+
+      - name: Recuperar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-ci.txt
+
+      - name: Ejecutar pruebas automatizadas
+        run: |
+          mkdir -p evidence/fase3
+          python -m pytest -q \
+            --junitxml=evidence/fase3/ci_pytest.xml
+
+      - name: Generar evidencia de calidad
+        run: |
+          python deployment/ci_quality.py
+
+      - name: Registrar modelo y artefactos
+        run: |
+          python src/register_model.py
+
+      - name: Verificar autorizacion sandbox
+        run: |
+          python deployment/reconcile.py \
+            --environment sandbox
+
+      - name: Verificar bloqueo productivo
+        run: |
+          if python deployment/reconcile.py \
+            --environment production; then
+            echo "ERROR: produccion autorizada"
+            exit 1
+          fi
+          python -c "import json; d=json.load(open('evidence/fase3/09_gate_production.json')); assert d['estado']=='BLOQUEADO' and not d['controles']['entorno_autorizado']; assert all(v for k,v in d['controles'].items() if k!='entorno_autorizado')"
+
+
+      - name: Ejecutar monitoreo automatizado
+        run: |
+          python monitoring/monitor.py
+
+      - name: Validar configuracion Docker
+        run: |
+          docker compose config \
+            > evidence/fase3/ci_compose_config.txt
+
+      - name: Desplegar sandbox
+        if: github.event_name != 'pull_request'
+        run: |
+          docker compose up -d --build \
+            --wait --wait-timeout 180
+
+      - name: Verificar servicios desplegados
+        if: github.event_name != 'pull_request'
+        run: |
+          docker compose ps \
+            | tee evidence/fase3/ci_deployment.txt
+
+          python deployment/smoke_test.py
+
+      - name: Conservar registros Docker
+        if: always()
+        run: |
+          mkdir -p evidence/fase3
+          docker compose logs --no-color \
+            > evidence/fase3/ci_docker_logs.txt || true
+
+      - name: Publicar evidencias
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidencias-fase3
+          path: |
+            evidence/fase3/
+            registry/
+          retention-days: 30
+
+      - name: Liberar recursos
+        if: always()
+        run: |
+          docker compose down --remove-orphans
