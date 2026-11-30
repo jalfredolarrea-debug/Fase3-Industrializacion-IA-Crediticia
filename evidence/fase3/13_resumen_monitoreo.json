@@ -1,0 +1,11 @@
+{
+    "tipo": "Simulacion controlada",
+    "metrica": "Population Stability Index",
+    "variables_monitoreadas": 3,
+    "escenarios": 3,
+    "operacion_normal_verificada": true,
+    "degradacion_detectada": true,
+    "recuperacion_simulada_verificada": true,
+    "alertas_criticas": 2,
+    "dictamen_productivo": "NO-GO"
+}

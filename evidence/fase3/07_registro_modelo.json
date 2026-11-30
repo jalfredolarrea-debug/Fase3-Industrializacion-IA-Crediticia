@@ -1,0 +1,24 @@
+{
+    "fecha_utc": "2026-11-30T02:49:01.546615+00:00",
+    "modelo": "Riesgo_Crediticio",
+    "version_mlflow": 2,
+    "version_sha256": "f3112a5d11ad",
+    "run_id": "a64f2fe431fe4652b5fc4af0a6fc7c11",
+    "dictamen_productivo": "NO-GO",
+    "dictamen_experimental": "GO condicionado",
+    "metricas": {
+        "sensibilidad": 0.7833333333333333,
+        "especificidad": 0.5642857142857143,
+        "roc_auc": 0.7588095238095237
+    },
+    "manifest_sha256": {
+        "artifacts/modelo_riesgo.joblib": "f3112a5d11adf6da1bd8c913c7d02ad08ca24982f087b32d1ee2d5d93819c385",
+        "artifacts/metadata.json": "74bcc7627d597c7fabdf081a6ae183f31a4fe60f031b020a2caf92fa71aa9cbb",
+        "data/creditos.csv": "a4e28e9ca9e250ca619b052f73bf63c1f4ab9c8e883a2b944f68251ed55a02f3",
+        "src/api.py": "a3fce721ea371dc2fc3f74c2493e19acbacaeceb3bdc0d6635702b90c90de687",
+        "src/train_model.py": "9fae46bda2bc4198a2e55f88ddb54ec964a9d6c6eb456e04200a1e06cc68a395",
+        "evidence/predicciones.csv": "0dc29660c96991c31fd3cb95b488fa47c0de0c27ea259d3d5c65145109e88b93",
+        "evidence/particiones.csv": "38f8b5df7cf68e1d922578eeb047ee71d30b47045b92f3aa6d3d2dec5f9b8be9",
+        "requirements-ci.txt": "af2c81768da97bb5d7733861ff3da9873a8f48fc182c267b2da2fd95c875b7c1"
+    }
+}

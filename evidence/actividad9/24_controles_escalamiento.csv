@@ -1,0 +1,10 @@
+Indicador,Umbral propuesto,Frecuencia,Responsable
+Latencia p95 online,<= 500 ms,Continuo,MLOps
+Errores HTTP 5xx,<= 1%,Continuo,MLOps
+Disponibilidad,>= 99.9%,Mensual,MLOps
+Disparate impact,Alerta si < 0.80,Mensual,Riesgos
+Brecha fairness,Alerta si > 10 pp,Mensual,Riesgos
+Data drift,Alerta si >= 30% variables,Diario,MLOps
+Desviacion de presupuesto,Alerta si > 10%,Mensual,FinOps
+Trazabilidad,100% de predicciones registradas,Continuo,MLOps
+Rechazos automaticos,0 durante piloto,Continuo,Negocio

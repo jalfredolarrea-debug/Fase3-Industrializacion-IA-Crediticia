@@ -1,0 +1,14 @@
+{
+    "fecha_utc": "2026-11-30T02:49:02.632747+00:00",
+    "entorno": "sandbox",
+    "version": "f3112a5d11ad",
+    "controles": {
+        "integridad_modelo": true,
+        "version_correcta": true,
+        "integridad_artefactos": true,
+        "pruebas_aprobadas": true,
+        "entorno_autorizado": true
+    },
+    "autorizado": true,
+    "estado": "AUTORIZADO"
+}

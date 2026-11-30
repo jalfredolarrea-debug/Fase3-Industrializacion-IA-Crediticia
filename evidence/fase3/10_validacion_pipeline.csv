@@ -1,0 +1,9 @@
+Componente,Validacion
+src/register_model.py,PASS
+deployment/reconcile.py,PASS
+deployment/ci_quality.py,PASS
+deployment/smoke_test.py,PASS
+tests/test_fase3.py,PASS
+GitHub Actions YAML,PASS
+Quality Gate sandbox,PASS
+Quality Gate production,PASS

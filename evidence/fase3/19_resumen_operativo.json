@@ -1,0 +1,14 @@
+{
+    "fecha_utc": "2026-11-30T02:47:37.147863+00:00",
+    "controles_totales": 9,
+    "controles_aprobados": 9,
+    "pruebas_automatizadas": 262,
+    "version_mlflow": 2,
+    "version_modelo": "f3112a5d11ad",
+    "factor_mejora_batch": 157.1423,
+    "alertas_criticas": 2,
+    "dictamen_productivo": "NO-GO",
+    "dictamen_experimental": "GO condicionado",
+    "github_actions": "PENDIENTE",
+    "estado_auditoria": "PASS"
+}

@@ -1,0 +1,8 @@
+Concepto,Tarifa USD,Fuente,Region,Fecha consulta
+CPU instancia,1.8e-05,https://cloud.google.com/run/pricing,us-central1,2026-11-29
+RAM instancia,2e-06,https://cloud.google.com/run/pricing,us-central1,2026-11-29
+CPU solicitud,2.4e-05,https://cloud.google.com/run/pricing,us-central1,2026-11-29
+RAM solicitud,2.5e-06,https://cloud.google.com/run/pricing,us-central1,2026-11-29
+CPU inactiva,2.5e-06,https://cloud.google.com/run/pricing,us-central1,2026-11-29
+RAM inactiva,2.5e-06,https://cloud.google.com/run/pricing,us-central1,2026-11-29
+Millon solicitudes,0.4,https://cloud.google.com/run/pricing,us-central1,2026-11-29

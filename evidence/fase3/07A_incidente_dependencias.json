@@ -1,0 +1,11 @@
+{
+    "fecha_utc": "2026-11-30T02:37:37.349628+00:00",
+    "incidente": "INC-F3-001",
+    "componente": "MLflow",
+    "causa_identificada": "Incompatibilidad de importacion con SQLAlchemy",
+    "accion_correctiva": "Fijar SQLAlchemy==2.0.40",
+    "compatibilidad_verificada": true,
+    "prevencion": "Version explicita en requirements-ci.txt",
+    "estado": "RESUELTO",
+    "registro_modelo_verificado": true
+}

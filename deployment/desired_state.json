@@ -1,0 +1,22 @@
+{
+    "proyecto": "IA Crediticia",
+    "entorno": "sandbox",
+    "estado_deseado": "activo",
+    "modelo": {
+        "nombre": "Riesgo_Crediticio",
+        "version_sha256": "f3112a5d11ad",
+        "sha256": "f3112a5d11adf6da1bd8c913c7d02ad08ca24982f087b32d1ee2d5d93819c385",
+        "ruta": "artifacts/modelo_riesgo.joblib",
+        "umbral": 0.28
+    },
+    "gobernanza": {
+        "dictamen_productivo": "NO-GO",
+        "permitir_sandbox": true,
+        "permitir_produccion": false,
+        "revision_humana_obligatoria": true
+    },
+    "calidad": {
+        "aprobacion_pruebas_requerida": 100,
+        "pruebas_minimas": 262
+    }
+}

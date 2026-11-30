@@ -1,0 +1,20 @@
+{
+    "actividad": 9,
+    "proyecto": "Escalamiento Responsable de IA Crediticia",
+    "fecha": "2026-11-29T23:59:33.941777",
+    "modelo": "Random Forest",
+    "umbral": 0.28,
+    "especificidad": 0.5642857142857143,
+    "sensibilidad": 0.7833333333333333,
+    "roc_auc": 0.7588095238095237,
+    "throughput_individual": 39.65873182411668,
+    "throughput_batch": 1948.0425540484548,
+    "factor_mejora_batch": 49.12014238599128,
+    "riesgos_identificados": 12,
+    "riesgos_criticos": 5,
+    "dimensiones_fairness_con_alerta": 3,
+    "arquitectura_recomendada": "Hibrida condicionada",
+    "dictamen_productivo": "NO-GO",
+    "dictamen_experimental": "GO condicionado",
+    "evidencias_verificadas": 27
+}

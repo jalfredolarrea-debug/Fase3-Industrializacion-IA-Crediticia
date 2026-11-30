@@ -1,0 +1,6 @@
+Fase,Periodo,Actividad,Responsable,Alcance,Criterio de aceptacion,Decision
+Fase 0,Semanas 1-2,Diagnostico y remediacion,Riesgos y Ciencia de datos,Resolver brechas predictivas y de fairness,Validacion independiente satisfactoria,NO-GO productivo
+Fase 1,Semanas 3-4,Sandbox cloud,MLOps y Seguridad,Pruebas sinteticas de arquitectura hibrida,Latencia p95 <= 500 ms; errores <= 1%,GO experimental condicionado
+Fase 2,Semanas 5-6,Shadow mode,"Riesgos, Negocio y Cumplimiento",Evaluacion sin afectar decisiones crediticias,"Fairness, privacidad y trazabilidad aprobadas",Sujeto a autorizacion previa
+Fase 3,Semanas 7-8,Piloto controlado,Comite de autorizacion,Uso limitado con supervision humana,Disponibilidad >= 99.9%; controles validados,GO sujeto a aprobacion formal
+Fase 4,Semanas 9-12,Escalamiento progresivo,"Negocio, MLOps y FinOps",Ampliacion gradual de capacidad autorizada,"SLO, fairness y presupuesto dentro de limites",GO condicionado a monitoreo continuo

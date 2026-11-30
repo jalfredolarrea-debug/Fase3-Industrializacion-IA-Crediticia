@@ -1,0 +1,10 @@
+Control,Resultado
+Pruebas automatizadas,PASS
+Registro MLflow,PASS
+Integridad de artefactos,PASS
+Autorizacion experimental,PASS
+Bloqueo productivo,PASS
+Deteccion de degradacion,PASS
+Recuperacion simulada,PASS
+Equivalencia predictiva,PASS
+Mejora de throughput,PASS

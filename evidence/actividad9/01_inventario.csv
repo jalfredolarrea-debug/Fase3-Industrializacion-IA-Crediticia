@@ -1,0 +1,9 @@
+Archivo,Disponible
+artifacts/modelo_riesgo.joblib,True
+artifacts/metadata.json,True
+data/creditos.csv,True
+evidence/particiones.csv,True
+evidence/predicciones.csv,True
+src/api.py,True
+compose.yaml,True
+docs/ARQUITECTURA.md,True

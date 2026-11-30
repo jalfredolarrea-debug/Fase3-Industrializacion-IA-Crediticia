@@ -1,0 +1,26 @@
+ escenario variable      psi  estado
+    NORMAL   amount 0.000000  NORMAL
+    NORMAL duration 0.000000  NORMAL
+    NORMAL      age 0.000000  NORMAL
+ DEGRADADO   amount 0.551357 CRITICO
+ DEGRADADO duration 0.715069 CRITICO
+ DEGRADADO      age 0.000000  NORMAL
+RECUPERADO   amount 0.000000  NORMAL
+RECUPERADO duration 0.000000  NORMAL
+RECUPERADO      age 0.000000  NORMAL
+
+RESUMEN DEL MONITOREO
+{
+    "tipo": "Simulacion controlada",
+    "metrica": "Population Stability Index",
+    "variables_monitoreadas": 3,
+    "escenarios": 3,
+    "operacion_normal_verificada": true,
+    "degradacion_detectada": true,
+    "recuperacion_simulada_verificada": true,
+    "alertas_criticas": 2,
+    "dictamen_productivo": "NO-GO"
+}
+
+MONITOREO: PASS
+

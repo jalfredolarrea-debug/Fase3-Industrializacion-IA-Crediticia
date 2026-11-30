@@ -1,0 +1,8 @@
+{
+    "scripts_validados": 5,
+    "pasos_pipeline": 14,
+    "controles_locales": 8,
+    "estado_local": "PASS",
+    "github_actions": "PENDIENTE DE EJECUCION",
+    "despliegue_docker": "PENDIENTE DE EJECUCION"
+}

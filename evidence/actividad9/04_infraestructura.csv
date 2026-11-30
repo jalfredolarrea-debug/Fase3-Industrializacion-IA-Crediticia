@@ -1,0 +1,11 @@
+Indicador,Valor
+Sistema operativo,Linux
+Python,3.13.18
+Scikit-learn,1.6.1
+CPU logicas,2
+RAM total GiB,12.67
+Memoria proceso MiB,258.17
+Modelo MiB,2.3653
+Variables predictivas,20
+Coincidencia predictiva,1.0
+Diferencia maxima probabilidades,9.71445146547012e-17

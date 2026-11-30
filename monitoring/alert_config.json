@@ -1,0 +1,11 @@
+{
+    "variables": [
+        "amount",
+        "duration",
+        "age"
+    ],
+    "psi_alerta": 0.1,
+    "psi_critico": 0.25,
+    "accion": "ESCALAR A REVISION HUMANA",
+    "reentrenamiento_automatico": false
+}

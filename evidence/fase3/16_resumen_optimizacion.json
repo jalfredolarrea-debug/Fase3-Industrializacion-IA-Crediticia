@@ -1,0 +1,11 @@
+{
+    "registros_por_repeticion": 200,
+    "repeticiones": 3,
+    "throughput_individual": 48.17743852745544,
+    "throughput_batch": 7570.713874354973,
+    "factor_mejora": 157.14230780535502,
+    "reduccion_tiempo_porcentual": 99.36363413903871,
+    "diferencia_maxima_probabilidades": 0.0,
+    "equivalencia_predictiva": true,
+    "alcance": "Inferencia directa del modelo en CPU"
+}

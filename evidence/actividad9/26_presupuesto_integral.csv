@@ -1,0 +1,4 @@
+Escenario,Predicciones mes,Inferencia USD,Almacenamiento y artefactos,Monitoreo y registros,Frontend y servicios auxiliares,Seguridad y gestion de accesos,Entrenamiento y validacion,Transferencia de datos,Servicios transversales USD,Subtotal mensual USD,Contingencia USD,Presupuesto mensual USD,Presupuesto anual USD,Ahorro mensual USD,Ahorro integral pct,Costo por 1000 USD
+A. Fija,1000000,210.24,10.0,15.0,10.0,10.0,15.0,5.0,65.0,275.24,41.286,316.526,3798.312,0.0,0.0,0.31652600000000003
+B. Elastica,1000000,17.84,10.0,15.0,10.0,10.0,15.0,5.0,65.0,82.84,12.426,95.266,1143.192,221.26,69.90263043162331,0.095266
+C. Hibrida,1000000,14.622,10.0,15.0,10.0,10.0,15.0,5.0,65.0,79.622,11.943299999999999,91.5653,1098.7836,224.96070000000003,71.07179189071357,0.09156529999999999

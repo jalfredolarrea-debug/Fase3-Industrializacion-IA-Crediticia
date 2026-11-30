@@ -1,0 +1,13 @@
+{
+    "fecha_utc": "2026-11-30T02:34:04.383361+00:00",
+    "pruebas_totales": 262,
+    "pruebas_aprobadas": 262,
+    "pruebas_fallidas": 0,
+    "errores": 0,
+    "omitidas": 0,
+    "porcentaje_aprobacion": 100.0,
+    "duracion_segundos": 16.1,
+    "estado": "PASS",
+    "entorno": "Google Colab",
+    "servidor_externo_requerido": false
+}
