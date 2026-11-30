@@ -201,16 +201,21 @@ El notebook histórico conserva las evidencias originales. La variante corregida
 | notebooks/ | Notebooks del proyecto |
 | .github/workflows/ | Pipeline CI/CD |
 
+
 ## 12. Entregables académicos
+
+La Fase III comprende los siguientes entregables:
 
 - Documento 1. Implementación del pipeline MLOps y GitOps.
 - Documento 2. Monitoreo, auditoría y optimización.
 - Portfolio técnico-estratégico.
-- Notebook ejecutado.
-- Evidencias de GitHub Actions.
-- Video de presentación y entrevista profesional (pendiente de incorporación).
+- Notebook de Google Colab ejecutado.
+- Repositorio de código fuente y configuraciones.
+- Evidencias de pruebas automatizadas y despliegue mediante GitHub Actions.
+- Video de presentación del proyecto y simulación de entrevista profesional.
 
-Los documentos académicos que contienen datos personales se integran al paquete privado de entrega.
+Los documentos académicos que contienen datos personales, así como los materiales complementarios, forman parte del paquete privado de entrega.
+
 
 ## 13. Conclusiones
 
