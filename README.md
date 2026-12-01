@@ -212,9 +212,17 @@ La Fase III comprende los siguientes entregables:
 - Notebook de Google Colab ejecutado.
 - Repositorio de código fuente y configuraciones.
 - Evidencias de pruebas automatizadas y despliegue mediante GitHub Actions.
-- Video de presentación del proyecto y simulación de entrevista profesional.
 
-Los documentos académicos que contienen datos personales, así como los materiales complementarios, forman parte del paquete privado de entrega.
+### Presentación profesional y simulación de entrevista
+
+El cuarto entregable se integra por dos videos complementarios:
+
+1. Presentación ejecutiva del proyecto.
+2. Simulación de entrevista profesional con preguntas técnicas, estratégicas y de gestión.
+
+[Consultar ambos videos en Google Drive](https://drive.google.com/drive/folders/1moIh-UHlRB_MAdNXdDIH1ZC83OLhP_Ra?usp=sharing)
+
+Los documentos académicos y materiales complementarios forman parte del paquete de entrega.
 
 
 ## 13. Conclusiones
